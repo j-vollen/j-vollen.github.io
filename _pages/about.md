@@ -15,25 +15,22 @@ redirect_from:
   Another strain of my research applies these ideas to ubiquitous tasks in AI decision-making systems, such as centroid clustering.
   More broadly, I am interested in topics at the intersection of microeconomic theory and algorithmics. <br/>
 
-  I am currently on the academic job market. Here is my [CV](https://j-vollen.github.io/files/CV_JeremyVollen.pdf) (updated September 2026).
+  I am currently on the academic job market. Here is my [CV](https://j-vollen.github.io/files/CV_JeremyVollen.pdf) (updated November 2026).
   
 
 ## **What's new?** 
+  *December 2026* Our paper "Check, Please: Verifiably Fair Clustering" has been accepted at AAAI 2027.
+
   *September 2026* Our paper "The Panel Complexity of Sortition: Is 12 Angry Men Enough?" has been accepted at NeurIPS 2026.
 
   *August 2026* Our paper "Approximate Strategyproofness in Approval-based Budget Division" received one of three Distinguished Paper awards at IJCAI!
 
   *August 2026* See you at IJCAI in Bremen, Germany! I'll be presenting "Approximate Strategyproofness in Approval-based Budget Division" in addition to giving talks at the workshops on Social Choice and Learning Algorithms (SCaLA) and Computational Fair Division (CFD). 
 
-  *May 2026* Our paper "Approximate Strategyproofness in Approval-based Budget Division" has been accepted at IJCAI 2026.
-
   *May 2026* Our paper "Fair Transit Stop Placement: A Clustering Perspective and Beyond" has been accepted at ICML 2026.
 
 
-##  **Working Papers**
-  **Check, Please: Verifiably Fair Clustering** <br/>
-  Yu He, Jeremy Vollen, Edith Elkind <br/>
-  \[[ Arxiv ](https://arxiv.org/abs/2605.12317) \] <br/>
+<!-- ##  **Working Papers** -->
 
 
 ##  **Journal Publications**
@@ -53,6 +50,10 @@ redirect_from:
   \[ [ Paper ](https://link.springer.com/article/10.1007/s10458-025-09715-7) \] (Supercedes the SAGT version below.) <br/>
 
 ##  **Conference Publications**
+  **Check, Please: Verifiably Fair Clustering** <br/>
+  Yu He, Jeremy Vollen, Edith Elkind <br/>
+  \[[ Arxiv ](https://arxiv.org/abs/2605.12317) \] \[ <font color='gray'>Forthcoming</font> **<font color='gray'>AAAI '27</font>** \] <br/>
+
   **The Panel Complexity of Sortition: Is 12 Angry Men Enough?** <br/>
   Johannes Brustle, Simone Fioravanti, Tomasz Ponitka, Jeremy Vollen <br/>
   \[[ Arxiv ](https://www.arxiv.org/abs/2504.20508) \] \[ <font color='gray'>Forthcoming</font> **<font color='gray'>NeurIPS '26</font>** \] <br/>
@@ -99,6 +100,6 @@ redirect_from:
   Pietro Biroli, Steven Bosworth, Marina Della Giusta, Amalia Di Girolamo, Sylvia Jaworska, Jeremy Vollen. (*Frontiers in Psychology* 2021) <br/>
   \[[paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371690/)\] \[[data and code](https://osf.io/upq5g/)\] \[[slides](https://www.dropbox.com/s/7efep219nnxoh2u/LifeLockdown_IZA-Jacobs-pres.pdf?dl=0)\] <br/>
 
- The economic potential for energy storage in Nevada <br/>
+ The Economic Potential for Energy Storage in Nevada <br/>
   Judy Chang, Ryan Hledik, John Imon Pedtke, Roger Lueken, Johannes Pfeifenberger, Jeremy Vollen. (2018) <br/>  
   \[[report](https://www.brattle.com/wp-content/uploads/2021/05/14618_economic_potential_for_storage_in_nevada_-_final.pdf)\] <br/>
