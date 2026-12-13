@@ -34,6 +34,11 @@ redirect_from:
 
 
 ##  **Journal Publications**
+  **Proportionally Representative Clustering** <br/>
+  Haris Aziz, Barton Lee, Sean Morota Chu, Jeremy Vollen, Toby Walsh <br/>
+  In *<font color='gray'> Artificial Intelligence </font>*, 2026. <br/>
+  \[ [ Paper ](https://www.sciencedirect.com/science/article/pii/S000437022600202X) \]  (Supercedes the WINE '24 paper below.) <br/>
+
   **Fair Lotteries in Collective Choice** <br/>
   Haris Aziz, Xinhang Lu, Mashbat Suzuki, Jeremy Vollen, Toby Walsh <br/>
   In *<font color='gray'> Artificial Intelligence </font>*, 2026. <br/>
@@ -42,12 +47,12 @@ redirect_from:
   **Approximately Fair and Population Consistent Budget Division via Simple Payment Schemes** <br/>
   Haris Aziz, Patrick Lederer, Xinhang Lu, Mashbat Suzuki, Jeremy Vollen <br/>
   In *<font color='gray'> Games and Economic Behavior </font>*, 154:208-225, 2025. <br/>
-  \[ [ Paper ](https://www.sciencedirect.com/science/article/pii/S0899825625001307) \]  (Supercedes the EC version below.) <br/>
+  \[ [ Paper ](https://www.sciencedirect.com/science/article/pii/S0899825625001307) \]  (Supercedes the EC '25 version below.) <br/>
 
   **Coordinating Monetary Contributions in Participatory Budgeting** <br/>
   Haris Aziz, Sujit Gujar, Manisha Padala, Mashbat Suzuki, Jeremy Vollen <br/>
   In *<font color='gray'> Autonomous Agents and Multi-Agent Systems </font>*, 39(34), 2025. <br/>
-  \[ [ Paper ](https://link.springer.com/article/10.1007/s10458-025-09715-7) \] (Supercedes the SAGT version below.) <br/>
+  \[ [ Paper ](https://link.springer.com/article/10.1007/s10458-025-09715-7) \] (Supercedes the SAGT '23 version below.) <br/>
 
 ##  **Conference Publications**
   **Check, Please: Verifiably Fair Clustering** <br/>
